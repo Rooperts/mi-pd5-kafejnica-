@@ -2,12 +2,12 @@
   color-scheme: light;
   --ink: #29271f;
   --muted: #716d62;
-  --paper: #f7f3eb;
+  --paper: #faf6f1;
   --surface: #fffefa;
   --line: #e7dfd1;
-  --accent: #6b3f2a;
-  --accent-dark: #4b2b1d;
-  --accent-soft: #efe3d5;
+  --accent: #6f4e37;
+  --accent-dark: #523a29;
+  --accent-soft: #efe5dc;
   --error: #a42f26;
   --success: #286343;
   --shadow: 0 16px 40px rgb(52 39 25 / 7%);
@@ -24,9 +24,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background:
-    radial-gradient(ellipse at 92% 8%, rgb(216 193 159 / 22%), transparent 28rem),
-    var(--paper);
+  background: var(--paper);
 }
 
 button,
@@ -281,7 +279,7 @@ input {
 }
 
 .button-secondary:hover:not(:disabled) {
-  background: #e7d5c1;
+  background: #e2d3c5;
 }
 
 .status-form {
@@ -328,7 +326,7 @@ input {
   margin: 0;
 }
 
-@media (max-width: 560px) {
+@media (max-width: 600px) {
   .site-header {
     padding: 2.5rem 0 1.75rem;
   }
@@ -346,13 +344,14 @@ input {
   }
 
   .menu-item {
+    grid-template-columns: 1fr;
     gap: 0.5rem;
   }
 
   .quantity-control {
-    grid-template-columns: 1fr;
-    justify-items: end;
-    gap: 0.25rem;
+    grid-template-columns: auto 4.5rem;
+    justify-items: start;
+    gap: 0.55rem;
   }
 
   .quantity-control input {
